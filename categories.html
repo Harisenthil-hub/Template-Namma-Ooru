@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop by Category - Namma Ooru Department</title>
+    <link rel="icon" href="./Namma Oru Department Store Logo b.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="categories.css">
+    <!-- Google Fonts: Inter & Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Google Material Icons -->
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="#" class="navbar-brand">
+                <div class="navbar-brand-img">
+                    <img src="./Namma Oru Department Store Logo b.png" alt="">
+                </div>
+                <span>NAMMA OORU <br> DEPARTMENT</span>
+
+            </a>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="hamburger">
+                <span class="material-symbols-outlined">menu</span>
+            </label>
+            <ul class="navbar-links">
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="./categories.html" class="active">Categories</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="navbar-actions">
+                <button class="icon-btn search-btn" aria-label="Search">
+                    <span class="">
+                        <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-width="2"
+                                d="m21 21-3.5-3.5M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z" />
+                        </svg>
+                    </span>
+                    <input type="text" placeholder="Search for products, groceries and more">
+                </button>
+                <button class="icon-btn cart-btn" aria-label="Cart">
+                    <span class="">
+                        <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M5 4h1.5L9 16m0 0h8m-8 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm8 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm-8.5-3h9.25L19 7H7.312" />
+                        </svg>
+                    </span>
+                    <span class="cart-badge">2</span>
+                </button>
+                <a href="#" class="whatsapp-btn nav-wa-btn">
+                    <span class="">
+                        <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M18.427 14.768 17.2 13.542a1.733 1.733 0 0 0-2.45 0l-.613.613a1.732 1.732 0 0 1-2.45 0l-1.838-1.84a1.735 1.735 0 0 1 0-2.452l.612-.613a1.735 1.735 0 0 0 0-2.452L9.237 5.572a1.6 1.6 0 0 0-2.45 0c-3.223 3.2-1.702 6.896 1.519 10.117 3.22 3.221 6.914 4.745 10.12 1.535a1.601 1.601 0 0 0 0-2.456Z" />
+                        </svg>
+                    </span>
+                    <span>Contact us</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header / Banner -->
+    <header class="page-header">
+        <div class="container header-container">
+            <img src="./flat-lay-bunch-fresh-provisions-donation.jpg" alt="">
+            <div class="header-text">
+                <h1>Shop by Category</h1>
+                <p>Everything you need, in one place</p>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- Main Categories Grid -->
+    <main>
+        <section class="categories-section">
+
+            <div class="container">
+                <div class="dept-categories-grid">
+                    <!-- Category 1: Groceries -->
+                    <div class="dept-category-card">
+                        <div class="dept-card-image">
+                            <img src="./groceries.jpg" alt="Groceries">
+                        </div>
+                        <div class="dept-card-content">
+                            <h3>Groceries & Essentials</h3>
+                            <div class="sub-categories">
+                                <span class="sub-cat-chip">Rice</span>
+                                <span class="sub-cat-chip">Oil</span>
+                                <span class="sub-cat-chip">Dals</span>
+                                <span class="sub-cat-chip">Spices</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 2: Fruits & Veg -->
+                    <div class="dept-category-card">
+                        <div class="dept-card-image">
+                            <img src="./front-view-vegetable.jpg" alt="Fruits & Vegetables">
+                        </div>
+                        <div class="dept-card-content">
+                            <h3>Fruits & Vegetables</h3>
+                            <div class="sub-categories">
+                                <span class="sub-cat-chip">Fresh Fruits</span>
+                                <span class="sub-cat-chip">Veggies</span>
+                                <span class="sub-cat-chip">Greens</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 3: Fashion -->
+                    <div class="dept-category-card">
+                        <div class="dept-card-image">
+                            <img src="./fashion.jpg" alt="Fashion">
+                        </div>
+                        <div class="dept-card-content">
+                            <h3>Fashion & Clothing</h3>
+                            <div class="sub-categories">
+                                <span class="sub-cat-chip">Men</span>
+                                <span class="sub-cat-chip">Women</span>
+                                <span class="sub-cat-chip">Kids</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 4: Electronics -->
+                    <div class="dept-category-card">
+                        <div class="dept-card-image">
+                            <img src="./gadgets.jpg" alt="Electronics">
+                        </div>
+                        <div class="dept-card-content">
+                            <h3>Electronics</h3>
+                            <div class="sub-categories">
+                                <span class="sub-cat-chip">Accessories</span>
+                                <span class="sub-cat-chip">Smart Home</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 5: Home & Kitchen -->
+                    <div class="dept-category-card">
+                        <div class="dept-card-image">
+                            <img src="./kitchen.jpg" alt="Home & Kitchen">
+                        </div>
+                        <div class="dept-card-content">
+                            <h3>Home & Kitchen</h3>
+                            <div class="sub-categories">
+                                <span class="sub-cat-chip">Cookware</span>
+                                <span class="sub-cat-chip">Decor</span>
+                                <span class="sub-cat-chip">Storage</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 6: Beauty -->
+                    <div class="dept-category-card">
+                        <div class="dept-card-image">
+                            <img src="./beauty.jpg" alt="Beauty">
+                        </div>
+                        <div class="dept-card-content">
+                            <h3>Beauty & Personal Care</h3>
+                            <div class="sub-categories">
+                                <span class="sub-cat-chip">Skincare</span>
+                                <span class="sub-cat-chip">Haircare</span>
+                                <span class="sub-cat-chip">Makeup</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 7: Stationery -->
+                    <div class="dept-category-card">
+                        <div class="dept-card-image">
+                            <img src="./stationery.png" alt="Stationery">
+                        </div>
+                        <div class="dept-card-content">
+                            <h3>Stationery & Office</h3>
+                            <div class="sub-categories">
+                                <span class="sub-cat-chip">Notebooks</span>
+                                <span class="sub-cat-chip">Pens</span>
+                                <span class="sub-cat-chip">Art Supplies</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 8: Toys -->
+                    <div class="dept-category-card">
+                        <div class="dept-card-image">
+                            <img src="./toys.png" alt="Toys">
+                        </div>
+                        <div class="dept-card-content">
+                            <h3>Toys & Kids</h3>
+                            <div class="sub-categories">
+                                <span class="sub-cat-chip">Puzzles</span>
+                                <span class="sub-cat-chip">Action Figures</span>
+                                <span class="sub-cat-chip">Games</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </section>
+
+        <!-- CTA Section -->
+        <section class="section cta-section">
+            <div class="container">
+                <div class="cta-box">
+                    <h2>Order all categories easily via WhatsApp</h2>
+                    <p>Simply click the button below, send us your list, and we'll take care of the rest!</p>
+                    <a href="#" class="whatsapp-btn cta-wa-btn">
+                        <span class="">
+                            <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true"
+                                xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none"
+                                viewBox="0 0 24 24">
+                                <path fill="currentColor" fill-rule="evenodd"
+                                    d="M12 4a8 8 0 0 0-6.895 12.06l.569.718-.697 2.359 2.32-.648.379.243A8 8 0 1 0 12 4ZM2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10a9.96 9.96 0 0 1-5.016-1.347l-4.948 1.382 1.426-4.829-.006-.007-.033-.055A9.958 9.958 0 0 1 2 12Z"
+                                    clip-rule="evenodd" />
+                                <path fill="currentColor"
+                                    d="M16.735 13.492c-.038-.018-1.497-.736-1.756-.83a1.008 1.008 0 0 0-.34-.075c-.196 0-.362.098-.49.291-.146.217-.587.732-.723.886-.018.02-.042.045-.057.045-.013 0-.239-.093-.307-.123-1.564-.68-2.751-2.313-2.914-2.589-.023-.04-.024-.057-.024-.057.005-.021.058-.074.085-.101.08-.079.166-.182.249-.283l.117-.14c.121-.14.175-.25.237-.375l.033-.066a.68.68 0 0 0-.02-.64c-.034-.069-.65-1.555-.715-1.711-.158-.377-.366-.552-.655-.552-.027 0 0 0-.112.005-.137.005-.883.104-1.213.311-.35.22-.94.924-.94 2.16 0 1.112.705 2.162 1.008 2.561l.041.06c1.161 1.695 2.608 2.951 4.074 3.537 1.412.564 2.081.63 2.461.63.16 0 .288-.013.4-.024l.072-.007c.488-.043 1.56-.599 1.804-1.276.192-.534.243-1.117.115-1.329-.088-.144-.239-.216-.43-.308Z" />
+                            </svg>
+                        </span>
+                        Order via WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seo Content Section -->
+        <section class="seo-content">
+            <div class="container seo-container">
+
+                <h2>Udumalpet's Ultimate One-Stop Online Shopping Destination</h2>
+                <p>
+                    Welcome to our department store, your trusted destination for online shopping.
+                    From daily groceries and electronics to fashion and home essentials, we bring
+                    everything you need under one roof with convenience and reliability.
+                </p>
+
+                <h3>What Can You Buy From Our Store?</h3>
+                <p>
+                    Our strength lies in the diversity of products we offer. Carefully curated
+                    categories ensure that every customer finds exactly what they are looking for.
+                </p>
+
+                <h4>Groceries & Daily Essentials</h4>
+                <p>
+                    Stock up on fresh fruits, vegetables, packaged food, beverages, household
+                    supplies, and daily necessities delivered with quality assurance.
+                </p>
+
+                <h4>Home & Kitchen Appliances</h4>
+                <p>
+                    Upgrade your home with essential appliances including refrigerators,
+                    washing machines, air conditioners, kitchen tools, mixers, kettles,
+                    cookware, and cleaning appliances designed to simplify your lifestyle.
+                </p>
+
+                <h4>Fashion & Beauty</h4>
+                <p>
+                    Discover the latest fashion trends for men, women, and kids. Shop clothing,
+                    footwear, accessories, beauty products, skincare, grooming essentials,
+                    and personal care items — all in one place.
+                </p>
+
+
+                <h4>Mobiles & Electronics</h4>
+                <p>
+                    Explore a wide range of smartphones, laptops, tablets, accessories, headphones,
+                    smartwatches, and home electronics. Whether you need devices for work,
+                    entertainment, or everyday use, we’ve got you covered.
+                </p>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="footer-brand-logo">
+                    <div class="footer-brand-img">
+                        <img src="./Namma Oru Department Store Logo b.png" alt="">
+                    </div>
+                    <span>NAMMA OORU<br>DEPARTMENT</span>
+                </div>
+                <p>Premium e-commerce experience tailored for the modern shopper.</p>
+                <div class="social-icons">
+                    <span class="social-placeholder">
+                        <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                            <path fill="white" fill-rule="evenodd"
+                                d="M3 8a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8Zm5-3a3 3 0 0 0-3 3v8a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3V8a3 3 0 0 0-3-3H8Zm7.597 2.214a1 1 0 0 1 1-1h.01a1 1 0 1 1 0 2h-.01a1 1 0 0 1-1-1ZM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm-5 3a5 5 0 1 1 10 0 5 5 0 0 1-10 0Z"
+                                clip-rule="evenodd" />
+                        </svg>
+                    </span>
+                    <span class="social-placeholder">
+                        <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="white" viewBox="0 0 24 24">
+                            <path fill-rule="evenodd"
+                                d="M13.135 6H15V3h-1.865a4.147 4.147 0 0 0-4.142 4.142V9H7v3h2v9.938h3V12h2.021l.592-3H12V6.591A.6.6 0 0 1 12.592 6h.543Z"
+                                clip-rule="evenodd" />
+                        </svg>
+
+                    </span>
+                    <span class="social-placeholder">
+                        <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="white" viewBox="0 0 24 24">
+                            <path
+                                d="M13.795 10.533 20.68 2h-3.073l-5.255 6.517L7.69 2H1l7.806 10.91L1.47 22h3.074l5.705-7.07L15.31 22H22l-8.205-11.467Zm-2.38 2.95L9.97 11.464 4.36 3.627h2.31l4.528 6.317 1.443 2.02 6.018 8.409h-2.31l-4.934-6.89Z" />
+                        </svg>
+
+                    </span>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Best Sellers</a></li>
+                    <li><a href="#">Sale</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Help</h4>
+                <ul>
+                    <li><a href="#">Delivery Info</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p><span class="">
+                        <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M11 16v-5.5A3.5 3.5 0 0 0 7.5 7m3.5 9H4v-5.5A3.5 3.5 0 0 1 7.5 7m3.5 9v4M7.5 7H14m0 0V4h2.5M14 7v3m-3.5 6H20v-6a3 3 0 0 0-3-3m-2 9v4m-8-6.5h1" />
+                        </svg>
+                    </span> nammaooru@shop.com</p>
+                <p><span class="">
+                        <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M18.427 14.768 17.2 13.542a1.733 1.733 0 0 0-2.45 0l-.613.613a1.732 1.732 0 0 1-2.45 0l-1.838-1.84a1.735 1.735 0 0 1 0-2.452l.612-.613a1.735 1.735 0 0 0 0-2.452L9.237 5.572a1.6 1.6 0 0 0-2.45 0c-3.223 3.2-1.702 6.896 1.519 10.117 3.22 3.221 6.914 4.745 10.12 1.535a1.601 1.601 0 0 0 0-2.456Z" />
+                        </svg>
+                    </span> +1 234 567 890</p>
+                <p><span class="">
+                        <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 13a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" />
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M17.8 13.938h-.011a7 7 0 1 0-11.464.144h-.016l.14.171c.1.127.2.251.3.371L12 21l5.13-6.248c.194-.209.374-.429.54-.659l.13-.155Z" />
+                        </svg>
+                    </span>S.V Puram, Udumalpet.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Brand Inc. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f6f7fb;
+    color: #333;
+}
+
+/* HEADER */
+.page-header {
+    background: #f6f7fb;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.page-header h1 {
+    font-size: 32px;
+}
+
+.page-header p {
+    margin-top: 8px;
+    color: #666;
+}
+
+/* CONTACT */
+
+.contact-section {
+    background-color: #eaeaea;
+}
+
+
+.contact-container {
+    padding: 50px 24px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.contact-info,
+.contact-form {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.info-desc,
+.form-desc {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 16px;
+}
+
+.info-item {
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+.info-item span {
+    font-weight: 500;
+}
+
+.store-hours {
+    margin-top: 20px;
+}
+
+.whatsapp-box {
+    margin-top: 20px;
+    background: #e7f7ee;
+    padding: 16px;
+    border-radius: 6px;
+}
+
+.whatsapp-box button {
+    margin-top: 10px;
+    padding: 10px 16px;
+    border: none;
+    background: #25D366;
+    color: #fff;
+    border-radius: 5px;
+}
+
+/* FORM */
+.form-group {
+    margin-bottom: 14px;
+}
+
+.form-group label {
+    font-size: 14px;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+textarea {
+    height: 100px;
+    resize: none;
+}
+
+.btn-submit {
+    margin-top: 10px;
+    padding: 12px 18px;
+    border: none;
+    background: #2874f0;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* SUPPORT */
+.support-section {
+    padding: 40px 24px;
+    text-align: center;
+}
+
+.support-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.support-card {
+    background: #f7f3f3;
+    padding: 18px;
+    border-radius: 8px;
+}
+
+.support-card h4 {
+    font-size: 17px;
+    font-weight: 600;
+    display: inline;
+    color: #eb3034;
+}
+
+/* MAP */
+.map-section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 24px 60px;
+}
+
+.map-box {
+    background: #eaeaea;
+    height: 280px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #777;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: #ccc;
+    padding: 40px 20px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+footer h4 {
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    .contact-section,
+    .support-grid,
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-links {
+        display: none;
+    }
+}

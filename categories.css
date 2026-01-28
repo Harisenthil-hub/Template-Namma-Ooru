@@ -1,0 +1,165 @@
+/* Categories Page Specific Styles */
+
+/* Page Header / Banner */
+
+.header-container{
+    position: relative;
+    height: 40vh;
+}
+
+.header-container img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.header-text{
+    position: absolute;
+    top: 35%;
+    left: 32%;
+
+}
+
+
+.page-header {
+    padding: 30px 0;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.page-header h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 10px;
+}
+
+.page-header p {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+}
+
+/* Main Categories Grid */
+.dept-categories-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    padding: 20px 0;
+}
+
+.dept-category-card {
+    background: white;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: var(--shadow-soft);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    border: 1px solid transparent;
+    display: flex;
+    flex-direction: column;
+}
+
+.dept-category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+    border-color: var(--border-subtle);
+}
+
+.dept-card-image {
+    height: 200px;
+    width: 100%;
+    background-color: #f4f4f4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.dept-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.dept-category-card:hover .dept-card-image img {
+    transform: scale(1.05);
+}
+
+.dept-card-content {
+    padding: 20px;
+    text-align: center;
+}
+
+.dept-card-content h3 {
+    font-size: 1.2rem;
+    color: var(--text-primary);
+    margin-bottom: 5px;
+}
+
+.dept-item-count {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin-bottom: 15px;
+    display: block;
+}
+
+/* Sub-categories Preview */
+.sub-categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.sub-cat-chip {
+    background-color: var(--bg-light);
+    color: var(--text-secondary);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    transition: all 0.2s ease;
+}
+
+.dept-category-card:hover .sub-cat-chip {
+    background-color: #f4f4f4;
+    color: #3b3e3c;
+}
+
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .dept-categories-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .dept-categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .page-header {
+        padding: 40px 0;
+    }
+
+    .page-header h1 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .dept-categories-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar-links {
+        display: none;
+        /* Rudimentary mobile menu hiding since we reused navbar HTML */
+    }
+
+    /* Show hamburger if reused JS were active, but for now just basic hiding */
+}
